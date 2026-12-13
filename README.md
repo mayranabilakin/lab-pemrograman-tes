@@ -1,6 +1,6 @@
 # proyek-lab-pemrograman
 
-## STUDORA — Student Productivity Digital Store
+## STUDORA — Student Productivity Digital Store ⭐
 
 Studora adalah digital store yang menyediakan template produktivitas untuk mahasiswa, berbasis Microsoft Excel dan Google Sheets. Studora membantu mahasiswa mengatur tugas kuliah, jadwal belajar, nilai akademik, dan keuangan pribadi tanpa harus membuat sistem sendiri dari nol.
 
